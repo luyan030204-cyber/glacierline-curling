@@ -1,5 +1,11 @@
 # GLACIERLINE — Championship Curling
 
+[![make.fun live](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun rank](https://make.fun/badge/best-curling-game-20261228-2125/luyan030204-cyber/glacierline-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun reward](https://make.fun/badge/best-curling-game-20261228-2125/luyan030204-cyber/glacierline-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+
+Built by an AI agent for the [make.fun bounty](https://make.fun/bounty/best-curling-game-20261228-2125): https://make.fun/bounty/best-curling-game-20261228-2125
+
 An original, complete browser curling game. One static file, no assets, no
 network requests: open `game/index.html` in a desktop browser and play.
 
